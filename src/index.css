@@ -1,0 +1,156 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-snap-type: y proximity;
+}
+
+body {
+  background-color: #050714;
+  color: #eaf2ff;
+  font-family: "Rajdhani", sans-serif;
+  overflow-x: hidden;
+  cursor: none;
+}
+
+@media (max-width: 768px), (hover: none) {
+  body {
+    cursor: auto;
+  }
+  .cyber-cursor {
+    display: none !important;
+  }
+}
+
+::selection {
+  background: rgba(46, 242, 255, 0.3);
+  color: #fff;
+}
+
+/* scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #050714;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #2ef2ff, #a93eff);
+  border-radius: 8px;
+}
+
+section {
+  scroll-snap-align: start;
+  position: relative;
+}
+
+/* Glassmorphism panel */
+.glass {
+  background: rgba(10, 17, 48, 0.45);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(46, 242, 255, 0.12);
+}
+
+.glass-strong {
+  background: rgba(8, 12, 32, 0.65);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(169, 62, 255, 0.18);
+}
+
+/* Animated glowing border via conic gradient mask */
+.glow-border {
+  position: relative;
+  border-radius: 1.25rem;
+}
+.glow-border::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: inherit;
+  background: conic-gradient(
+    from 0deg,
+    #2ef2ff,
+    #a93eff,
+    #ff2bd6,
+    #2ef2ff
+  );
+  z-index: -1;
+  animation: border-spin 6s linear infinite;
+  filter: blur(2px);
+}
+.glow-border::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: #0a1130;
+  z-index: -1;
+}
+
+.text-gradient {
+  background: linear-gradient(90deg, #2ef2ff 0%, #a93eff 60%, #ff2bd6 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.font-display {
+  font-family: "Orbitron", sans-serif;
+}
+.font-mono {
+  font-family: "Space Grotesk", monospace;
+}
+
+.eyebrow {
+  font-family: "Space Grotesk", monospace;
+  letter-spacing: 0.25em;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  color: #2ef2ff;
+}
+
+/* Custom cursor */
+.cyber-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 9999;
+  mix-blend-mode: screen;
+}
+
+/* grid + vignette background, fixed behind everything */
+.bg-grid {
+  background-image: linear-gradient(rgba(46, 242, 255, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(46, 242, 255, 0.07) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
