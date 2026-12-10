@@ -3,9 +3,9 @@
 export const profile = {
   name: "Subramani",
   initials: "S",
-  roles: ["Python Developer", "Web Developer", "Machine Learning", "BCA Student"],
-  tagline: "BCA Student | Python Developer | Web Developer | ML Enthusiast",
-  location: "Singampunari, Tamil Nadu, India",
+  roles: ["Python Developer", "Web Developer", "Cloud computing", "Linux administration" , "Networking"],
+  tagline: "AWS | Python Developer | Web Developer | Networking | Cloud computing",
+  location: "Singampunari, Tamil Nadu(630-502), India",
   email: "krsubramani488@gmail.com",
   phone: "+91 8248520488",
   github: "https://github.com/krsubramani488-rgb",
@@ -16,7 +16,7 @@ export const profile = {
 
 export const about = {
   description:
-    "Motivated BCA student with foundational skills in HTML, JavaScript, C,Linux,AWS Tools, Python, and web development. Experienced in academic projects, Python programming, and machine learning concepts through practical coursework and internships. Strong problem-solving and collaboration abilities with an interest in developing efficient software solutions.",
+    "BCA graduate (2026) and fresher software developer trained in Python, Linux, AWS, and networking through a Cloud Computing Master Program. Built Python projects including a machine learning fake review detection system, SQLite quiz app, and a generative AI assistant. Seeking an entry-level Software Developer or Cloud role.",
   stats: [
     { label: "Years of Experience", value: 1, suffix: "+" },
     { label: "Projects Completed", value: 6, suffix: "+" },
@@ -38,26 +38,26 @@ export const techStack = [
     category: "Tools & Cloud",
     items: [
       { name: "AWS Basics", level: 70 },
-      { name: "Microsoft 365", level: 80 },
       { name: "Oracle Cloud Infrastructure", level: 68 },
-      { name: "Hibernate Framework", level: 60 },
-      { name: "Java Spring Network", level: 60 },
-      { name: "LINUX", level: 70 }
+      { name: "Networking (CCNA)", level: 60 },
+      { name: "LINUX", level: 70 },
+      { name: "Github", level: 75 },
+      { name: "Microsoft 365", level: 80 }
     ],
   },
   {
-    category: "AI / ML",
+    category: "AI",
     items: [
-      { name: "Machine Learning Basics", level: 65 },
+      { name: "Generative AI", level: 70 },
       { name: "Data Preprocessing", level: 70 },
-      { name: "Feature Extraction", level: 65 },
+      { name: "prompting", level: 80 },
     ],
   },
   {
     category: "Web",
     items: [
       { name: "Front-End Development", level: 80 },
-      { name: "Responsive Web Design", level: 85 },
+      { name: "Web Design", level: 85 },
     ],
   },
 ];
@@ -72,6 +72,17 @@ export const experience = [
       "Solving programming issues",
       "Practical coding assignments",
       "Improved software workflow understanding",
+    ],
+  },
+  {
+    year: "2026",
+    title: "cloud Master Intern",
+    org: "Besant Technology",
+    points: [
+      "debugging Python programs",
+      "Solving security issues",
+      "Command line interface handling",
+      "IAM access controll & Network security",
     ],
   },
   {
@@ -125,24 +136,24 @@ export const education = [
 
 export const certifications = [
   { name: "Oracle Cloud Infrastructure Certification", year: "2025" },
-  { name: "Hibernate Framework Basics", year: "" },
-  { name: "Java Spring Network Course", year: "" },
+  { name: "Hibernate Framework Basics", year: "2025" },
+  { name: "Java Spring Network Course", year: "2025" },
   { name: "Python Internship Completion", year: "2025" },
+  { name: "Cloud master program" , year: "2026"}
 ];
 
 export const softSkills = [
   "Problem Solving",
-  "Team Collaboration",
+  "Linux Administration",
   "Communication",
   "Adaptability",
   "Time Management",
   "Networking",
-  "Presentation Skills",
+  "AWS cloud tools ;IAM ,EC2 ,S3 , VPC ,RDS",
 ];
 
 export const languages = [
   { name: "English", level: 90 },
-  { name: "French", level: 45 },
 ];
 
 export const navLinks = [
